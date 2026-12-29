@@ -1,0 +1,18 @@
+﻿Designator,Footprint,Quantity,Value,Part Reference,Comments
+C1,0603,1,100pf,,
+"C2, C4",0805,2,10uf,,
+C3,0603,1,1uf,,
+F1,0805,1,5V 2A,https://www.aliexpress.com/item/1005013203947661.html,
+J1,FPC_8PINS_0.5P,1,Fingerprint Sensor FFC,https://www.aliexpress.com/item/1005009401169371.html,"8P, 10 Pcs"
+J2,Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal,1,Battery Connector MX1.25,,
+J3,Molex_PicoBlade_53261-0571_1x05-1MP_P1.25mm_Horizontal,1,Keyboard Connector MX1.25,,
+J4,4 Pads,1,Additional Port,,
+P1,USB_C_Receptacle_G-Switch_GT-USB-7010ASV_Edited,1,USB_C_Receptacle_USB2.0_16P,https://www.lcsc.com/product-detail/C2988369.html,
+R1,0603,1,1M,,
+"R2, R3",0603,2,5.1k,,
+"TP1, TP2, TP3",TestPoint_Pad_D1.0mm,3,TestPoint,,
+U1,QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,1,CH334F,https://www.aliexpress.com/item/1005013422945845.html,
+Y1,Crystal_SMD_2520-4Pin_2.5x2.0mm,1,12Mhz,https://www.digikey.com/en/products/detail/raltron-electronics/R2520-12-000-12-2030-EXT-TR-NS1/22531246,
+,,,,,
+Others,,,,,
+8P FFC Cable,,,,https://www.aliexpress.com/item/1005007529962344.html,"15CM, 8P, A, 10PCS, 0.5MM Pitch"
